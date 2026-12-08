@@ -1,16 +1,51 @@
-# BlocoCraft — Defesa da Arquitetura
+<div align="center">
 
-Jogo de cruzadinha com ambientação inspirada em jogos de construção em blocos. O jogador seleciona pistas, preenche as casas e derrota um mob ao acertar a palavra.
+# 🧱 RAM · Roube (os villagers), Ataque, Minere
+
+**Jogo de Arquitetura Computacional em um mundo de blocos**
+
+![HTML5](https://img.shields.io/badge/HTML5-0b0b0b?style=for-the-badge&logo=html5&logoColor=5DAA3F)
+![CSS3](https://img.shields.io/badge/CSS3-0b0b0b?style=for-the-badge&logo=css&logoColor=5DAA3F)
+![JavaScript](https://img.shields.io/badge/JavaScript-0b0b0b?style=for-the-badge&logo=javascript&logoColor=5DAA3F)
+
+### [▶ Jogar agora](https://figuegab.github.io/RAM-Rouba-Ataca-e-Minera/)
+
+</div>
+
+---
+
+## Sobre o jogo
+
+O **RAM** revisa 12 termos de Arquitetura Computacional em dois modos, com ambientação inspirada em jogos de construção em blocos. Roda direto no navegador, em HTML, CSS e JavaScript puros, sem bibliotecas e sem instalação.
+
+É uma atividade da Sprint 3 de Arquitetura Computacional, no curso de Análise e Desenvolvimento de Sistemas da **SPTech**.
 
 ## Como jogar
+
+### Cruzadinha
+
 1. Selecione uma pista horizontal ou vertical.
-2. Digite uma letra em cada casa correspondente.
-3. Clique em **Atacar mob** para verificar a palavra selecionada e derrotar o inimigo.
-4. Use **Conferir todas** para marcar palavras corretas/incorretas e ver o total.
+2. Digite uma letra em cada casa da palavra.
+3. Clique em **Atacar mob** para conferir a palavra selecionada. Se estiver certa, o inimigo é derrotado.
+4. Use **Conferir todas** para marcar as palavras corretas e incorretas de uma vez.
 5. Clique em **Reiniciar aventura** para limpar o tabuleiro.
 
+### Aventura 2D: Rota do Ender Dragon
+
+1. Clique em **Jogar a aventura 2D**.
+2. Cada inimigo traz uma pergunta de múltipla escolha. Escolha uma alternativa e confirme.
+3. Acertou, o inimigo cai e você avança para o próximo encontro.
+4. Errou, você perde uma das **3 vidas** e continua no mesmo encontro. Sem vidas, a partida termina.
+5. São 13 encontros. O último é o chefão, o Ender Dragon.
+
 ## Palavras e pistas
-As respostas são escritas em maiúsculas, sem acentos e sem espaços.
+
+As respostas da cruzadinha são escritas em maiúsculas, sem acentos e sem espaços.
+
+<details>
+<summary>Ver as 12 palavras (contém as respostas)</summary>
+
+<br>
 
 | Palavra no tabuleiro | Pista |
 |---|---|
@@ -27,24 +62,31 @@ As respostas são escritas em maiúsculas, sem acentos e sem espaços.
 | RAM | Armazenamento volátil usado temporariamente por programas em execução. |
 | DMA | Recurso que permite transferências entre memória e periféricos sem intervenção contínua do processador. |
 
+</details>
+
 ## Estrutura
-- `index.html` — estrutura da página.
-- `style.css` — visual e responsividade.
-- `script.js` — tabuleiro, pistas, validação e lógica do jogo.
 
-## Publicação
-Crie um repositório público chamado `arqcomp-cruzadinha`, coloque estes arquivos na raiz e publique pela opção GitHub Pages (branch `main`, pasta `/root`). Depois de publicado, adicione o endereço real do site nesta seção:
+- `index.html`: estrutura da página.
+- `style.css`: visual, sprites em CSS e responsividade.
+- `script.js`: tabuleiro, pistas, perguntas, vidas e lógica dos dois modos.
+- `AGENTS.md`: contexto do projeto para agentes de IA.
 
-**Link do site:** a preencher após publicar no GitHub Pages.
+## Como rodar localmente
 
-## Versionamento exigido na atividade
-Faça pelo menos 6 commits em pelo menos 2 dias diferentes. Sugestões de mensagens:
-- `feat: cria estrutura inicial do jogo`
-- `feat: adiciona tabuleiro com 12 palavras cruzadas`
-- `feat: implementa seleção de pistas e ataques`
-- `feat: adiciona conferência e contador de acertos`
-- `fix: ajusta navegação entre casas`
-- `style: aplica tema de aventura em blocos`
-- `docs: cria README com regras e pistas`
+```bash
+git clone https://github.com/figuegab/RAM-Rouba-Ataca-e-Minera.git
+```
 
-> Observação: o PDF da atividade contém a lista de termos e as regras, mas não inclui o e-book com as definições. Portanto, confira as pistas com o material didático da disciplina antes da entrega final.
+Depois, abra o `index.html` no navegador.
+
+## Uso de IA
+
+Usei agentes de IA como apoio no desenvolvimento. As instruções que dei a eles estão no [AGENTS.md](AGENTS.md).
+
+---
+
+<div align="center">
+
+Feito por [Gabriel Figueiredo](https://github.com/figuegab)
+
+</div>
